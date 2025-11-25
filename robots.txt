@@ -1,0 +1,19 @@
+User-agent: *
+Disallow: /config/
+Disallow: /includes/
+Disallow: /backups/
+Disallow: /logs/
+Disallow: /uploads/
+Disallow: /api/
+Disallow: /ajax/
+Disallow: *.sql
+Disallow: *.log
+Disallow: *.bak
+Disallow: setup.php
+Disallow: security_audit.php
+
+Allow: /
+Allow: /index.php
+Allow: /login.php
+
+Sitemap: https://yourdomain.com/sitemap.xml
